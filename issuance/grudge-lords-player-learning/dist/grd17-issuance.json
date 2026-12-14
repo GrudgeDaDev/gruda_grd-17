@@ -1,0 +1,52 @@
+{
+  "networkId": "cec18ed21308cf0fe15cad4b9e04b0fd275dcd08",
+  "consensus": "proof-of-stake",
+  "blocks": [
+    {
+      "index": 0,
+      "timestamp": 1797227241291,
+      "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "merkleRoot": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nonce": 0,
+      "difficulty": 1,
+      "transactions": [],
+      "validator": "GRUDGE_GENESIS",
+      "signature": "45822c16d64f48d712634c65e96b76f48e9782924a33356cd8a3285d78380144",
+      "hash": "c9020b44ea99e297070cb59ad68c69c82ebc77fc2370169b2032a5c9f3654e52"
+    },
+    {
+      "index": 1,
+      "timestamp": 1797227241294,
+      "previousHash": "c9020b44ea99e297070cb59ad68c69c82ebc77fc2370169b2032a5c9f3654e52",
+      "merkleRoot": "293452ce782e2a39ba26bc8a67bbab46f2f15561201e71b825d49433797c3627",
+      "nonce": 0,
+      "difficulty": 1,
+      "transactions": [
+        {
+          "type": "issuance",
+          "standard": "GRD-17",
+          "asset": "grudge-lords.player-learning",
+          "version": "1.0.0",
+          "sha256": "869e3a6b31c288dd41cb8703743fc557abe503921a1200f42570f4c4198a681a",
+          "bytes": 4112,
+          "compressed": {
+            "algorithm": "brotli-q11",
+            "bytes": 1759,
+            "sha256": "589120ec1ec5eca4f13001da9a8834785ba72bfdd372f4ab223bd91f47cd36f5",
+            "file": "module.json.br",
+            "ratio": 2.34
+          },
+          "source": {
+            "world": "@racalvin/grudge-lords",
+            "commit": "30fdb53f",
+            "read": "2026-12-14"
+          },
+          "issuer": "@@grokbuild for @racalvin"
+        }
+      ],
+      "validator": "grd17-validator",
+      "signature": "2216d7b98dfcbad2c15a1dd199611bdcd0ab11ed3410053fad80449c912495a5",
+      "hash": "0e2adb28c5931347773c06e8f42203d0c646909360ebab45b5f50958803ae22f"
+    }
+  ]
+}
