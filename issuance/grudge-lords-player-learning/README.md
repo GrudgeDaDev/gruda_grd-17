@@ -22,6 +22,12 @@ gathering, camp and Quick Craft, build mode, and factions, classes and professio
   hashes (`module.sha256`, check with `sha256sum -c`) and the issuance chain (`grd17-issuance.json`: a genesis block
   and the issuance block).
 
+## Verify
+
+`bun issuance/verify.mjs` checks every record under `issuance/`: the file hashes, that the compressed copy decompresses
+to the module, the chain recomputed with `blockchain/blockchain.js`, and a rebuild that must reproduce the module and
+its compressed copy byte for byte. The GRD-17 issuance check workflow runs it on every push and pull request.
+
 ## Notes
 
 - There is no live GRD-17 ledger: the GRD-17 and blockchain routes on api.grudge-studio.com answer 404, and

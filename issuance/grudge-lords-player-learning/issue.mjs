@@ -8,11 +8,13 @@ import { createHash } from "node:crypto";
 import { mkdirSync, writeFileSync } from "node:fs";
 import zlib from "node:zlib";
 import { createRequire } from "node:module";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
 import { MODULE, SOURCE } from "./module.mjs";
 
 const require = createRequire(import.meta.url);
 const GrudachainCore = require("../../blockchain/blockchain.js");
-const LIMIT = 10 * 1024, OUT = process.argv[2] || "dist";
+const LIMIT = 10 * 1024, OUT = resolve(dirname(fileURLToPath(import.meta.url)), process.argv[2] || "dist");
 const sha256 = (b) => createHash("sha256").update(b).digest("hex");
 
 const canonical = (v) => Array.isArray(v) ? `[${v.map(canonical).join(",")}]`
@@ -55,8 +57,8 @@ block.hash = core.calculateBlockHash(block);
 const chain = { networkId: core.networkId, consensus: core.consensus, blocks: [genesis, block] };
 const valid = block.previousHash === genesis.hash && block.merkleRoot === core.calculateMerkleRoot(block.transactions) && block.hash === core.calculateBlockHash(block);
 
-mkdirSync(new URL(`./${OUT}/`, import.meta.url), { recursive: true });
-const out = (name, data) => writeFileSync(new URL(`./${OUT}/${name}`, import.meta.url), data);
+mkdirSync(OUT, { recursive: true });
+const out = (name, data) => writeFileSync(join(OUT, name), data);
 out("module.json", JSON.stringify(MODULE, null, 2) + "\n");
 out("module.canonical.json", raw);
 out(tx.compressed.file, best.out);

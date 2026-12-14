@@ -1,0 +1,23 @@
+name: GRD-17 issuance check
+
+# Every GRD-17 issuance record under issuance/*/dist must still hold: its file hashes, its compressed copy, its chain
+# recomputed with blockchain/blockchain.js, and a rebuild that reproduces the module byte for byte.
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.2 # the Bun that issued the records: brotli/zstd output must match byte for byte
+      - name: Verify issuance records
+        run: bun issuance/verify.mjs
