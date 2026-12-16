@@ -24,6 +24,8 @@ concurrency:
 jobs:
   # Build job
   build:
+    # The docs site is served from GrudgeDaDev's repo; forks don't have Pages enabled, so they skip instead of failing.
+    if: github.repository == 'GrudgeDaDev/gruda_grd-17'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
