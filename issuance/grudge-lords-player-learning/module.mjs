@@ -1,10 +1,10 @@
 // The Grudge Lords player learning module: what a new player (or the game's AI teaching them) needs, taken
 // from the game's own source at the commit below. Every section names the file it was read from.
-export const SOURCE = { world: "@racalvin/grudge-lords", commit: "30fdb53f", read: "2026-12-14" };
+export const SOURCE = { world: "@racalvin/grudge-lords", commit: "37497105", read: "2026-12-15" };
 
 export const MODULE = {
   id: "grudge-lords.player-learning",
-  version: "1.0.0",
+  version: "1.1.0",
   game: "Grudge Lords",
   world: SOURCE.world,
   sourceCommit: SOURCE.commit,
@@ -15,11 +15,13 @@ export const MODULE = {
       title: "Escape the brig",
       source: "escape.js, intro.js",
       steps: [
-        "You wake a prisoner in the brig of a pirate galleon in a storm.",
-        "Name your first crew member (Grell, Ash, Reef or Vale). They help you escape and build your camp ashore.",
-        "Press E to make a break for it.",
-        "Read the class card (YOUR CLASS: TAKE UP YOUR ARMS), then press E or click To Arms.",
-        "The kraken takes the ship: block with C, double-tap S to dodge back, hold LMB three times to clear the way.",
+        "You wake a prisoner in the brig of a pirate galleon in a storm. Skip the film if you want.",
+        "Step 1 of 3: pick a race (Human, Barbarian, Dwarf, Elf, Orc, or Undead). The body in the cell changes with it.",
+        "Step 2 of 3: pick a class and the kit it starts with.",
+        "Step 3 of 3: name yourself. The sea offers names, or type your own. Place leftover points with + on the right.",
+        "Press BREAK YOUR CHAINS. That leaves the cell.",
+        "Then read the arms card (YOUR CLASS: TAKE UP YOUR ARMS) and press E or click TO ARMS.",
+        "The kraken has the ship. The card teaches the hands: LMB to attack, C to block, double-tap a direction to dodge, E to grab.",
       ],
     },
     {

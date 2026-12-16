@@ -2,15 +2,16 @@
 
 The learning module players (and the game's AI) learn Grudge Lords from: the brig escape, combat keys, Heroes Island,
 gathering, camp and Quick Craft, build mode, and factions, classes and professions. Every lesson names the file of
-@racalvin/grudge-lords it was read from, at commit `30fdb53f`.
+@racalvin/grudge-lords it was read from, at commit `37497105`. The opener is the live brig chooser: race, class, name
+and leftover points, then BREAK YOUR CHAINS, then the arms card.
 
 | | |
 |---|---|
-| Module (canonical JSON) | 4,112 B · SHA-256 `869e3a6b31c288dd41cb8703743fc557abe503921a1200f42570f4c4198a681a` |
-| Compressed (best of 4) | brotli q11: 1,759 B · SHA-256 `589120ec1ec5eca4f13001da9a8834785ba72bfdd372f4ab223bd91f47cd36f5` |
-| Other codecs tried | zstd 22: 2,046 B · deflate 9: 2,051 B · gzip 9: 2,069 B |
+| Module (canonical JSON) | 4,347 B · SHA-256 `b934c03c91646b6a6e362319ecdcaa23f92c326be41ae3d683c34315ddc14b27` |
+| Compressed (best of 4) | brotli q11: 1,849 B · SHA-256 `8e233b67f382d2df82d7b4e2ffec948d4f0bc7491cf0bc6ec0b3173167c4607c` |
+| Other codecs tried | zstd 22: 2,155 B · deflate 9: 2,160 B · gzip 9: 2,178 B |
 | Limit | 10,240 B; the file decompresses back to an identical module |
-| GRD-17 issuance block | `0e2adb28c5931347773c06e8f42203d0c646909360ebab45b5f50958803ae22f` (Merkle root `293452ce…3627`) |
+| GRD-17 issuance block | `7496b1c6c077f66a4f6efbb9869cee59377a97ee32e363850da8df35049b25d4` (Merkle root `694985ad…aa2b`) |
 
 ## Files
 
